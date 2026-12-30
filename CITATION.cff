@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Private candidate artifact. Author metadata and a final version must be confirmed before public citation."
+title: "FM-II local reachability: Lean 4 proof artifact"
+type: software
+authors:
+  - name: "siyuw4178-del"
+repository-code: "https://github.com/siyuw4178-del/fmii-reachability-lean"

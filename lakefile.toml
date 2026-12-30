@@ -1,0 +1,6 @@
+name = "ilr"
+version = "0.1.0"
+defaultTargets = ["ILR"]
+
+[[lean_lib]]
+name = "ILR"
